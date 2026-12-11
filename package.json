@@ -19,20 +19,18 @@
     "@react-three/fiber": "^8.15.12",
     "@sanity/image-url": "^1.0.1",
     "framer-motion": "^7.3.6",
-    "next": "12.3.1",
+    "next": "12.3.7",
     "next-sanity": "^0.8.4",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-hook-form": "^7.36.1",
     "react-indiana-drag-scroll": "^3.0.0-alpha",
-    "react-simple-typewriter": "^4.0.2",
+    "react-simple-typewriter": "^5.0.1",
     "react-social-icons": "^5.14.0",
     "react-spring": "^9.5.5",
     "react-spring-carousel": "^2.0.19",
     "react-use-draggable-scroll": "^0.4.7",
-    "sanity": "^2.33.2",
-    "three": "^0.182.0",
-    "vercel": "^28.4.5"
+    "three": "^0.182.0"
   },
   "devDependencies": {
     "@types/node": "18.7.21",
@@ -41,10 +39,13 @@
     "@types/three": "^0.182.0",
     "autoprefixer": "^10.4.12",
     "eslint": "8.24.0",
-    "eslint-config-next": "12.3.1",
+    "eslint-config-next": "12.3.7",
     "postcss": "^8.4.16",
     "tailwind-scrollbar": "^2.0.1",
     "tailwindcss": "^3.1.8",
     "typescript": "4.8.3"
+  },
+  "resolutions": {
+    "three": "^0.182.0"
   }
 }
