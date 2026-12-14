@@ -31,5 +31,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/leandrofiadone/portfolio3.0.git"
+  },
+  "resolutions": {
+    "cross-spawn": "^7.1.2"
   }
 }
